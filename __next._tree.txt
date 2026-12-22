@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/40zjhtpucnw66.css","style"]
+:HL["/_next/static/media/c50b0495a1ff0f08-s.p.2sla2yow9-9p_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/0ghokpwtwgs85.css","style"]
+:HL["/sponsors/citadel-blue.svg","image"]
+:HL["/sponsors/crackd.svg","image"]
+:HL["/sponsors/sendcutsend.jpg","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"f5xVMVv25_GDLaepKlsuq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
